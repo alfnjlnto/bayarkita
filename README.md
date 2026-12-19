@@ -119,10 +119,10 @@ uas pemrograman/
 
 ## Link Demo & Video Tutorial
 
-- **Repository GitHub:** Tambahkan URL repositori publik di akun GitHub `alfnjlnto` setelah di-push.
-- **Link Demo (GitHub Pages / Netlify):** Tambahkan URL deployment aktif setelah proses hosting selesai.
-- **Video Tutorial (YouTube, maks. 5 menit):** Tambahkan URL video demo penggunaan aplikasi setelah diunggah.
-
+- **Repository GitHub:** https://github.com/alfnjlnto/bayarkita
+- **Link Demo (Live Server Tugas):** https://alfian-bayarkita.tugaspakfajar.my.id
+- **Link Demo (GitHub Pages):** https://alfnjlnto.github.io/bayarkita/
+- **Video Demo (YouTube, 06:52):** https://www.youtube.com/watch?v=Lqb7eq_XVgQ
 ---
 
 ## Catatan Penting
